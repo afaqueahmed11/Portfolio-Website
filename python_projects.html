@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Python Projects - Afaque Ahmed</title>
+
+    <!--==================== STYLES ====================-->
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/styles.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/projects.css') }}">
+<style>
+    /* Reduce image container size only on Python Projects page */
+    #python-projects .portfolio__img {
+        width: 150px;       /* Adjust image width */
+        height: 180px;      /* Adjust height */
+        object-fit: cover;  /* Keep proportions and crop edges neatly */
+        border-radius: 10rem; /* Optional: rounded corners for a clean look */
+        margin: 0 auto;     /* Center the images */
+        display: block;
+    }
+
+    /* Optionally reduce grid spacing for a tighter layout */
+    #python-projects .portfolio__content {
+        gap: 1rem;
+    }
+</style>
+
+</head>
+<body>
+    <!--==================== HEADER ====================-->
+    <header class="header" id="header">
+        <nav class="nav container">
+            <a href="{{ url_for('home') }}" class="nav__logo">Afaque Ahmed</a>
+            <ul class="nav__list grid">
+                <li class="nav__item"><a href="{{ url_for('home') }}" class="nav__link">← Back to Portfolio</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!--==================== MAIN ====================-->
+    <main class="main">
+        <section class="portfolio section" id="python-projects">
+            <h2 class="section__title">Python Development Projects</h2>
+            <span class="section__subtitle">My Python-based software & web applications</span>
+
+            <div class="portfolio__container container grid">
+                <!-- Project 1 -->
+                <div class="portfolio__content grid">
+                    <img src="{{ url_for('static', filename='img/python-project1.jpg') }}" alt="Calculator App" class="portfolio__img">
+                    <div class="portfolio__data">
+                        <h3 class="portfolio__title">Calculator</h3>
+                        <p class="portfolio__description">
+                            A simple yet elegant Python calculator built using Tkinter GUI.
+                            It performs basic arithmetic operations and demonstrates event-driven programming in Python.
+                        </p>
+                        <!-- GitHub button -->
+                        <a href="#" class="button button--flex button--small" onclick="showComingSoon('Calculator GitHub Repository')" style="margin-top: 1rem;">
+                            <i class="uil uil-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 2 - TO-DO APP WITH REAL GITHUB LINK -->
+                <div class="portfolio__content grid">
+                    <img src="{{ url_for('static', filename='img/python-project2.jpg') }}" alt="To-Do App" class="portfolio__img">
+                    <div class="portfolio__data">
+                        <h3 class="portfolio__title">To-Do App</h3>
+                        <p class="portfolio__description">
+                            A task management application created using Python and Tkinter that allows users to add, mark complete, and delete tasks.
+                            It features a clean, user-friendly interface and local data storage.
+                        </p>
+                        <!-- REAL GitHub button for To-Do App -->
+                        <a href="https://github.com/afaqueahmed11/To-do-App" target="_blank" class="button button--flex button--small" style="margin-top: 1rem;">
+                            <i class="uil uil-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 3 -->
+                <div class="portfolio__content grid">
+                    <img src="{{ url_for('static', filename='img/python-project4.png') }}" alt="Tourist Site" class="portfolio__img">
+                    <div class="portfolio__data">
+                        <h3 class="portfolio__title">Tourist Site</h3>
+                        <p class="portfolio__description">
+                            A Flask-based web project showcasing famous tourist destinations in Pakistan.
+                            Includes photo galleries, travel information, and a responsive design for smooth user experience.
+                        </p>
+                        <!-- GitHub button -->
+                        <a href="#" class="button button--flex button--small" onclick="showComingSoon('Tourist Site GitHub Repository')" style="margin-top: 1rem;">
+                            <i class="uil uil-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 4 -->
+                <div class="portfolio__content grid">
+                    <img src="{{ url_for('static', filename='img/python-project3.png') }}" alt="Portfolio Website" class="portfolio__img">
+                    <div class="portfolio__data">
+                        <h3 class="portfolio__title">Portfolio Website</h3>
+                        <p class="portfolio__description">
+                            This personal portfolio website — built with Flask, HTML, CSS, and JavaScript — highlights my education, research, and projects.
+                            Designed to be responsive and visually appealing across all devices.
+                        </p>
+                        <!-- GitHub button -->
+                        <a href="#" class="button button--flex button--small" onclick="showComingSoon('Portfolio Website GitHub Repository')" style="margin-top: 1rem;">
+                            <i class="uil uil-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Project 5 -->
+                <div class="portfolio__content grid">
+                    <img src="{{ url_for('static', filename='img/python-project5.png') }}" alt="Plant Disease Classification App" class="portfolio__img">
+                    <div class="portfolio__data">
+                        <h3 class="portfolio__title">Plant Disease Classification App</h3>
+                        <p class="portfolio__description">
+                            A machine learning project using TensorFlow and OpenCV to detect plant leaf diseases through image classification.
+                            Developed a Flask web interface for uploading images and viewing predictions.
+                        </p>
+                        <!-- GitHub button -->
+                        <a href="#" class="button button--flex button--small" onclick="showComingSoon('Plant Disease Classification App GitHub Repository')" style="margin-top: 1rem;">
+                            <i class="uil uil-github"></i> View Code
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div style="text-align:center; margin-top:2rem;">
+                <a href="{{ url_for('home') }}" class="button button--flex">
+                    ← Back to Portfolio
+                </a>
+            </div>
+        </section>
+    </main>
+
+    <!--==================== FOOTER ====================-->
+    <footer class="footer">
+        <div class="footer__bg">
+            <div class="footer__container container grid">
+                <div>
+                    <h1 class="footer__title">Afaque Ahmed</h1>
+                    <span class="footer__subtitle">Botany Student & Researcher</span>
+                </div>
+                <ul class="footer__links">
+                    <li><a href="{{ url_for('home') }}" class="footer__link">Home</a></li>
+                    <li><a href="{{ url_for('home') }}#research" class="footer__link">Research</a></li>
+                    <li><a href="{{ url_for('home') }}#contact" class="footer__link">Contact</a></li>
+                </ul>
+            </div>
+            <p class="footer__copy">&#169; Afaque Ahmed. All rights reserved</p>
+        </div>
+    </footer>
+
+    <!--==================== JS ====================-->
+    <script src="https://unpkg.com/swiper@7/swiper-bundle.min.js"></script>
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+    
+    <!-- Add this script for the coming soon functionality -->
+    <script>
+        function showComingSoon(platform) {
+            alert(`${platform} will be added soon!`);
+            return false;
+        }
+    </script>
+</body>
+</html>
